@@ -1,0 +1,10 @@
+lightao/
+├── app/
+│ ├── page.tsx ← Interface upload
+│ └── api/match/route.ts ← Algo matching
+├── lib/
+│ ├── parse-cctp.ts ← Lit le CCTP Word
+│ └── parse-dpgf.ts ← Lit le DPGF Excel
+├── public/
+│ └── logo2.png ← Ton logo
+└── package.json
